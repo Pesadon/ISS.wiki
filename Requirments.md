@@ -1,4 +1,4 @@
-# NON FUNCTIONAL REQUIREMENTS
+# Non Functional Requirements
 ## Performance: 
 the game should run smoothly (144 fps)(Note by Stefano: I think we’ll have to lower our expectations on this one lol) on various hardware configurations. Response times should be as low as possible (1 ms).
 Usability: the game menu should be intuitive, allowing users to easily access and change settings. The placement of interactive elements, such as buttons, should be thoughtfully considered within the overall user interface layout, ensuring that they are positioned in a way that aligns with established principles of visual hierarchy, cognitive load reduction, and user flow. These buttons must not only be ergonomically positioned within the context of the screen or viewport but also designed with a clear affordance that intuitively signals their function, thereby facilitating ease of use. This means that their size, shape, and color contrast should be optimized for both discoverability and accessibility, ensuring that users can effortlessly identify and interact with them without confusion or unnecessary mental processing. Additionally, their spatial organization should follow conventions and best practices for user interface design, minimizing ambiguity and maximizing user understanding, all while maintaining consistency with the overall aesthetic and functional design language of the application or system.
@@ -17,7 +17,7 @@ to ensure maximum linguistic and semantic consistency, it is advisable that the 
 ## Compatibility: 
 the game should be compatible with Windows, Linux, MacOS.
 
-# FUNCTIONAL REQUIREMENTS 
+# Functional Requirements
 ## Character Control: 
 The player must have the ability to fully control interactions with NPCs (non-playable characters), allowing them to engage in meaningful dialogues that can significantly influence the progression of the game. The decisions made during these interactions should have tangible consequences that alter the direction of the story, opening up new paths or even changing the outcome of certain events. In addition, the player should be granted complete control over their inventory, enabling them to manage, equip, or use items as they see fit. This includes the ability to organize, sort, and access various items they collect throughout the game world, making it a key aspect of their strategic decision-making process. This level of control ensures a dynamic and personalized gaming experience, where player choices shape both the narrative and gameplay elements
 ## Ambiental Interactions: 
