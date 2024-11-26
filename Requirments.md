@@ -1,6 +1,6 @@
 # Non Functional Requirements
 ## Performance 
-The game should run smoothly (144 fps)(Note by Stefano: I think we’ll have to lower our expectations on this one lol) on various hardware configurations. Response times should be as low as possible (1 ms).
+The game should run smoothly (60 fps) on various hardware configurations. Response times should be as low as possible (1 ms).
 ## Usability 
 The game menu should be intuitive, allowing users to easily access and change settings. The placement of interactive elements, such as buttons, should be thoughtfully considered within the overall user interface layout, ensuring that they are positioned in a way that aligns with established principles of visual hierarchy, cognitive load reduction, and user flow. These buttons must not only be ergonomically positioned within the context of the screen or viewport but also designed with a clear affordance that intuitively signals their function, thereby facilitating ease of use. This means that their size, shape, and color contrast should be optimized for both discoverability and accessibility, ensuring that users can effortlessly identify and interact with them without confusion or unnecessary mental processing. Additionally, their spatial organization should follow conventions and best practices for user interface design, minimizing ambiguity and maximizing user understanding, all while maintaining consistency with the overall aesthetic and functional design language of the application or system.
 ## Reliability 
